@@ -330,4 +330,3 @@ In this task, I learned how to:
 - Perform Helm upgrades and rollbacks.
 - Connect an application to separate read and write database services.
 
-**Task 3 was successfully implemented and tested.**
