@@ -1,0 +1,20 @@
+
+app:
+  replicas: 2
+
+mysql:
+  writeReplicas: 1
+  readReplicas: 2
+
+images:
+  api:
+    repository: webapp-api
+    tag: task3
+    pullPolicy: IfNotPresent
+  mysql:
+    repository: webapp-mysql
+    tag: task3
+    pullPolicy: IfNotPresent
+
+storage:
+  size: 2Gi
